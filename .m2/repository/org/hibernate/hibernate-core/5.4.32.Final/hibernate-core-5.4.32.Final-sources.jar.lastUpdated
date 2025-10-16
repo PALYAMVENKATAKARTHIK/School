@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Fri Oct 04 18:31:27 IST 2024
+@default-central-https\://repo.maven.apache.org/maven2/.lastUpdated=1728046887574
+https\://repo.maven.apache.org/maven2/.error=Could not transfer artifact org.hibernate\:hibernate-core\:jar\:sources\:5.4.32.Final from/to central (https\://repo.maven.apache.org/maven2)\: No such host is known (repo.maven.apache.org)

@@ -1,0 +1,351 @@
+00:00:00.002700 main     VirtualBox COM Server 7.1.4 r165100 win.amd64 (Oct 10 2024 18:57:17) release log
+00:00:00.002703 main     Log opened 2025-03-13T11:25:13.027630400Z
+00:00:00.002703 main     Build Type: release
+00:00:00.002708 main     OS Product: Windows 11
+00:00:00.002709 main     OS Release: 10.0.26100
+00:00:00.002709 main     OS Service Pack: 
+00:00:00.031549 main     DMI Product Name: HP Laptop 15s-fq5xxx
+00:00:00.044916 main     DMI Product Version:  
+00:00:00.044922 main     Firmware type: UEFI
+00:00:00.045168 main     Secure Boot: Enabled
+00:00:00.045178 main     Host RAM: 7863MB (7.6GB) total, 1142MB available
+00:00:00.045182 main     Executable: C:\Program Files\Oracle\VirtualBox\VBoxSVC.exe
+00:00:00.045183 main     Process ID: 3584
+00:00:00.045183 main     Package type: WINDOWS_64BITS_GENERIC
+00:00:00.045185 main     Windows Features:
+00:00:00.045185 main       Core Isolation (Memory Integrity): ENABLED
+00:00:00.120651          VirtualBox: object creation starts
+00:00:00.120872          Home directory: 'C:\Users\pvkar\.VirtualBox'
+00:00:00.121004          Installed Drivers:
+00:00:00.134690          Loading settings file "C:\Users\pvkar\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.136178          usbLibGetDevices: Starting USB device enumeration
+00:00:00.137387          Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&1f22412b&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+00:00:00.137443          Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&1f22412b&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+00:00:00.139291          usbLibGetDevices: Found 3 USB devices, 0 captured
+00:00:00.139344          USB: Unknown USB device detected (idVendor: 0x0bda, idProduct: 0xb00c)
+00:00:00.139355          USB: Unknown USB device detected (idVendor: 0x30c9, idProduct: 0x0064)
+00:00:00.268674          netIfIsWireless: CreateFile on '\\.\{B3C52762-2FB7-4223-AB42-B6AE580981B6}' failed with rcWin=2 (0x2) - ignoring
+00:00:00.273727          HostDnsMonitor: initializing
+00:00:00.286158          HostDnsMonitor: updating information
+00:00:00.286180          HostDnsMonitor: old information
+00:00:00.286181            no server entries
+00:00:00.286181            no domain set
+00:00:00.286181            no search string entries
+00:00:00.286182          HostDnsMonitor: new information
+00:00:00.286182            server 1: 192.168.77.181
+00:00:00.286182            no domain set
+00:00:00.286183            no search string entries
+00:00:00.289024          VD: VDInit finished with VINF_SUCCESS
+00:00:00.289884          Platform architecture set to 'x86'
+00:00:00.290307          Loading settings file "C:\Users\pvkar\Downloads\kali-linux-2024.4-virtualbox-amd64\kali-linux-2024.4-virtualbox-amd64.vbox" with version "1.19-windows"
+00:00:00.290575          Platform architecture set to 'x86'
+00:00:00.290853          Platform architecture set to 'x86'
+00:00:00.291277          Loading settings file "C:\Users\pvkar\AppData\Local\Genymobile\Genymotion\deployed\Google Pixel 3 XL\Google Pixel 3 XL.vbox" with version "1.19-windows"
+00:00:00.291498          Platform architecture set to 'x86'
+00:00:00.291504          Platform architecture set to 'x86'
+00:00:00.291595          Platform architecture set to 'x86'
+00:00:00.291751          Platform architecture set to 'x86'
+00:00:00.292211          VirtualBox: object created
+00:00:00.402695          Saving settings file "C:\Users\pvkar\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.406905          Finished saving settings file "C:\Users\pvkar\.VirtualBox\VirtualBox.xml"
+00:00:00.407052          Saving settings file "C:\Users\pvkar\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.409253          Finished saving settings file "C:\Users\pvkar\.VirtualBox\VirtualBox.xml"
+00:00:00.409380          Saving settings file "C:\Users\pvkar\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.411423          Finished saving settings file "C:\Users\pvkar\.VirtualBox\VirtualBox.xml"
+00:00:01.229415          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:01.326941          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:00:02.941193          Saving settings file "C:\Users\pvkar\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:02.948485          Finished saving settings file "C:\Users\pvkar\.VirtualBox\VirtualBox.xml"
+00:00:02.957931          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:02.966295          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:00:09.605798          Launched VM: 88823248 pid: 13716 (0x3594) frontend: GUI/Qt name: Google Pixel 3 XL
+00:00:09.638779          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:09.660012          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:00:15.524080          Platform architecture set to 'x86'
+00:00:15.691479          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:15.695303          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:00:16.782772          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={70401eef-c8e9-466b-9660-45cb3e9979e4} aComponent={ExtPackManagerWrap} aText={No extension pack by the name 'Oracle VirtualBox Extension Pack' was found}, preserve=false aResultDetail=0
+00:00:16.868670          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:24.303326          netIfIsWireless: CreateFile on '\\.\{B3C52762-2FB7-4223-AB42-B6AE580981B6}' failed with rcWin=2 (0x2) - ignoring
+00:00:24.493590          Saving settings file "C:\Users\pvkar\AppData\Local\Genymobile\Genymotion\deployed\Google Pixel 3 XL\Google Pixel 3 XL.vbox" with version "1.19-windows"
+00:00:24.497525          Finished saving settings file "C:\Users\pvkar\AppData\Local\Genymobile\Genymotion\deployed\Google Pixel 3 XL\Google Pixel 3 XL.vbox"
+00:00:24.537758          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:24.552730          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={The machine is not mutable or saved (state is Starting)}, preserve=false aResultDetail=0
+00:00:24.569864          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:24.586517          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Starting)}, preserve=false aResultDetail=0
+00:00:24.603068          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={The machine is not mutable or saved (state is Starting)}, preserve=false aResultDetail=0
+00:00:24.609314          Saving settings file "C:\Users\pvkar\AppData\Local\Genymobile\Genymotion\deployed\Google Pixel 3 XL\Google Pixel 3 XL.vbox" with version "1.19-windows"
+00:00:24.616244          Finished saving settings file "C:\Users\pvkar\AppData\Local\Genymobile\Genymotion\deployed\Google Pixel 3 XL\Google Pixel 3 XL.vbox"
+00:00:24.637490          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:24.641813          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Starting)}, preserve=false aResultDetail=0
+00:00:24.755586          netIfIsWireless: CreateFile on '\\.\{B3C52762-2FB7-4223-AB42-B6AE580981B6}' failed with rcWin=2 (0x2) - ignoring
+00:00:25.452154          NetworkServiceRunning: started 'VBoxNetDHCP.exe', pid 00005dac
+00:00:26.304503          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:00:26.304955          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:00:26.305432          HostDnsMonitorProxy::GetDomainName: no domain set
+00:00:26.305501          HostDnsMonitorProxy::GetNameServers:
+00:00:26.305514            name server 1: 192.168.77.181
+00:00:26.305557          HostDnsMonitorProxy::GetSearchStrings:
+00:00:26.305563            no search string entries
+00:00:26.350432          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:26.377568          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:26.404235          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:00:29.192177          Saving settings file "C:\Users\pvkar\AppData\Local\Genymobile\Genymotion\deployed\Google Pixel 3 XL\Google Pixel 3 XL.vbox" with version "1.19-windows"
+00:00:29.196666          Finished saving settings file "C:\Users\pvkar\AppData\Local\Genymobile\Genymotion\deployed\Google Pixel 3 XL\Google Pixel 3 XL.vbox"
+00:00:29.205653          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:29.226198          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:00:47.993200          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={d644ad1e-c501-4fc7-9ab6-aa6d763bc540} aComponent={VirtualBoxWrap} aText={Ńo extension pack providing a cryptographic support module could be found}, preserve=false aResultDetail=0
+00:00:47.999089          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 0 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:00:47.999179          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 0 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:00:47.999267          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 1 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:00:47.999417          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 1 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:00:48.009473          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:49.192280          netIfIsWireless: CreateFile on '\\.\{B3C52762-2FB7-4223-AB42-B6AE580981B6}' failed with rcWin=2 (0x2) - ignoring
+00:00:49.663067          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={d644ad1e-c501-4fc7-9ab6-aa6d763bc540} aComponent={VirtualBoxWrap} aText={Ńo extension pack providing a cryptographic support module could be found}, preserve=false aResultDetail=0
+00:00:49.669981          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 0 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:00:49.670085          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 0 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:00:49.670169          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 1 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:00:49.670241          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 1 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:00:49.678739          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:49.790993          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={d644ad1e-c501-4fc7-9ab6-aa6d763bc540} aComponent={VirtualBoxWrap} aText={Ńo extension pack providing a cryptographic support module could be found}, preserve=false aResultDetail=0
+00:00:49.795594          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 0 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:00:49.795667          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 0 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:00:49.795768          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 1 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:00:49.795884          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 1 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:00:49.802516          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:52.841288          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={d644ad1e-c501-4fc7-9ab6-aa6d763bc540} aComponent={VirtualBoxWrap} aText={Ńo extension pack providing a cryptographic support module could be found}, preserve=false aResultDetail=0
+00:00:52.850025          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 0 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:00:52.850244          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 0 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:00:52.852083          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 1 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:00:52.856121          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 1 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:00:52.868130          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:01:35.273395          Saving settings file "C:\Users\pvkar\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:01:35.277228          Finished saving settings file "C:\Users\pvkar\.VirtualBox\VirtualBox.xml"
+00:01:35.317580          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:01:35.345201          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:01:35.511578          Launched VM: 88955232 pid: 6688 (0x1a20) frontend: GUI/Qt name: kali-linux-2024.4-virtualbox-amd64
+00:01:35.574615          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:01:35.607344          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:01:46.800424          Platform architecture set to 'x86'
+00:01:47.097482          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:01:47.104864          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:01:48.651443          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={70401eef-c8e9-466b-9660-45cb3e9979e4} aComponent={ExtPackManagerWrap} aText={No extension pack by the name 'Oracle VirtualBox Extension Pack' was found}, preserve=false aResultDetail=0
+00:01:48.826117          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:01:59.965592          netIfIsWireless: CreateFile on '\\.\{B3C52762-2FB7-4223-AB42-B6AE580981B6}' failed with rcWin=2 (0x2) - ignoring
+00:02:00.793832          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:02:00.812487          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:02:00.814780          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Starting)}, preserve=false aResultDetail=0
+00:02:00.842923          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={The machine is not mutable or saved (state is Starting)}, preserve=false aResultDetail=0
+00:02:04.140731          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:02:04.142404          HostDnsMonitorProxy::GetDomainName: no domain set
+00:02:04.142588          HostDnsMonitorProxy::GetNameServers:
+00:02:04.142631            name server 1: 192.168.77.181
+00:02:04.142775          HostDnsMonitorProxy::GetSearchStrings:
+00:02:04.142814            no search string entries
+00:02:04.213677          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:02:04.261293          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:02:04.296745          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:04:12.445108          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:04:12.451437          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:04:12.482522          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Paused)}, preserve=false aResultDetail=0
+00:04:14.719680          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:04:14.762684          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:04:14.786809          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Stopping)}, preserve=false aResultDetail=0
+00:04:14.907178          Saving settings file "C:\Users\pvkar\Downloads\kali-linux-2024.4-virtualbox-amd64\kali-linux-2024.4-virtualbox-amd64.vbox" with version "1.19-windows"
+00:04:14.923053          Finished saving settings file "C:\Users\pvkar\Downloads\kali-linux-2024.4-virtualbox-amd64\kali-linux-2024.4-virtualbox-amd64.vbox"
+00:04:14.951924          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:04:14.984982          ERROR [COM]: aRC=E_INVALIDARG (0x80070057) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={Properties with TRANSIENT or TRANSRESET flag cannot be set or modified if VM is not running}, preserve=false aResultDetail=0
+00:04:14.998943          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:04:15.064040          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:04:15.976569          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:04:16.007717          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:04:20.242903          Launched VM: 91256944 pid: 9764 (0x2624) frontend: GUI/Qt name: kali-linux-2024.4-virtualbox-amd64
+00:04:20.292010          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:04:20.316368          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:04:29.622724          Platform architecture set to 'x86'
+00:04:29.861951          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:04:29.870639          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:04:31.448178          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={70401eef-c8e9-466b-9660-45cb3e9979e4} aComponent={ExtPackManagerWrap} aText={No extension pack by the name 'Oracle VirtualBox Extension Pack' was found}, preserve=false aResultDetail=0
+00:04:31.585517          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:04:42.056245          netIfIsWireless: CreateFile on '\\.\{B3C52762-2FB7-4223-AB42-B6AE580981B6}' failed with rcWin=2 (0x2) - ignoring
+00:04:42.589854          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:04:42.604250          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:04:42.621869          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={The machine is not mutable or saved (state is Starting)}, preserve=false aResultDetail=0
+00:04:42.651099          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Starting)}, preserve=false aResultDetail=0
+00:04:45.101893          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:04:45.102605          HostDnsMonitorProxy::GetDomainName: no domain set
+00:04:45.102709          HostDnsMonitorProxy::GetNameServers:
+00:04:45.102721            name server 1: 192.168.77.181
+00:04:45.102770          HostDnsMonitorProxy::GetSearchStrings:
+00:04:45.102777            no search string entries
+00:04:45.154095          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:04:45.211322          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:04:45.246513          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:09:45.774880 dns-monitor HostDnsMonitor: updating information
+00:09:45.775351 dns-monitor HostDnsMonitor: unchanged
+00:15:46.538373 dns-monitor HostDnsMonitor: updating information
+00:15:46.538768 dns-monitor HostDnsMonitor: unchanged
+00:15:49.460326 dns-monitor HostDnsMonitor: updating information
+00:15:49.460377 dns-monitor HostDnsMonitor: unchanged
+00:24:04.612113          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={d644ad1e-c501-4fc7-9ab6-aa6d763bc540} aComponent={VirtualBoxWrap} aText={Ńo extension pack providing a cryptographic support module could be found}, preserve=false aResultDetail=0
+00:24:04.633617          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 0 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:24:04.633717          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 0 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:24:04.633810          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 1 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:24:04.633887          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 1 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:24:04.651252          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:24:04.789042          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={d644ad1e-c501-4fc7-9ab6-aa6d763bc540} aComponent={VirtualBoxWrap} aText={Ńo extension pack providing a cryptographic support module could be found}, preserve=false aResultDetail=0
+00:24:04.795073          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 0 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:24:04.795954          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 0 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:24:04.796208          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 1 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:24:04.796366          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 1 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:24:04.807936          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:24:05.487672          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={d644ad1e-c501-4fc7-9ab6-aa6d763bc540} aComponent={VirtualBoxWrap} aText={Ńo extension pack providing a cryptographic support module could be found}, preserve=false aResultDetail=0
+00:24:05.493956          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 0 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:24:05.494901          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 0 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:24:05.495225          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 1 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:24:05.495356          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 1 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:24:05.519473          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:24:05.675563          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:24:05.802051          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:24:05.828274          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:24:06.316804          Saving settings file "C:\Users\pvkar\AppData\Local\Genymobile\Genymotion\deployed\Google Pixel 3 XL\Google Pixel 3 XL.vbox" with version "1.19-windows"
+00:24:06.335423          Finished saving settings file "C:\Users\pvkar\AppData\Local\Genymobile\Genymotion\deployed\Google Pixel 3 XL\Google Pixel 3 XL.vbox"
+00:24:06.380855          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:24:06.395449          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:24:06.406131          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:24:06.652925          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={d644ad1e-c501-4fc7-9ab6-aa6d763bc540} aComponent={VirtualBoxWrap} aText={Ńo extension pack providing a cryptographic support module could be found}, preserve=false aResultDetail=0
+00:24:06.665009          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 0 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:24:06.665400          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 0 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:24:06.665683          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 1 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:24:06.665826          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={No storage device attached to device slot 1 on port 1 of controller 'IDEController'}, preserve=false aResultDetail=0
+00:24:06.683598          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:24:08.262802 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:24:08.269621 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&1f22412b&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+00:24:08.272411 USBPROXY usbLibGetDevices: Found 3 USB devices, 0 captured
+01:07:11.558996 dns-monitor HostDnsMonitor: updating information
+01:07:11.559063 dns-monitor HostDnsMonitor: unchanged
+01:22:34.207166 dns-monitor HostDnsMonitor: updating information
+01:22:34.207257 dns-monitor HostDnsMonitor: old information
+01:22:34.207277 dns-monitor   server 1: 192.168.77.181
+01:22:34.207291 dns-monitor   no domain set
+01:22:34.207303 dns-monitor   no search string entries
+01:22:34.207318 dns-monitor HostDnsMonitor: new information
+01:22:34.207330 dns-monitor   no server entries
+01:22:34.207341 dns-monitor   no domain set
+01:22:34.207352 dns-monitor   no search string entries
+01:22:34.229226          HostDnsMonitorProxy::GetDomainName: no domain set
+01:22:34.229467          HostDnsMonitorProxy::GetNameServers:
+01:22:34.229504            no name server entries
+01:22:34.229660          HostDnsMonitorProxy::GetSearchStrings:
+01:22:34.229687            no search string entries
+01:22:36.613919 dns-monitor HostDnsMonitor: updating information
+01:22:36.613982 dns-monitor HostDnsMonitor: old information
+01:22:36.614004 dns-monitor   no server entries
+01:22:36.614019 dns-monitor   no domain set
+01:22:36.614032 dns-monitor   no search string entries
+01:22:36.614046 dns-monitor HostDnsMonitor: new information
+01:22:36.614059 dns-monitor   server 1: 192.168.77.181
+01:22:36.614156 dns-monitor   no domain set
+01:22:36.614170 dns-monitor   no search string entries
+01:22:36.615181          HostDnsMonitorProxy::GetDomainName: no domain set
+01:22:36.615379          HostDnsMonitorProxy::GetNameServers:
+01:22:36.615431            name server 1: 192.168.77.181
+01:22:36.615600          HostDnsMonitorProxy::GetSearchStrings:
+01:22:36.615630            no search string entries
+01:22:39.190014 dns-monitor HostDnsMonitor: updating information
+01:22:39.190102 dns-monitor HostDnsMonitor: unchanged
+01:23:00.516718 USBPROXY usbLibGetDevices: Starting USB device enumeration
+01:23:00.572897 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&1f22412b&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+01:23:00.827222 USBPROXY usbLibGetDevices: Found 3 USB devices, 0 captured
+01:23:00.835170 USBPROXY USB: Unknown USB device detected (idVendor: 0x30c9, idProduct: 0x0064)
+01:23:01.325769 USBPROXY usbLibGetDevices: Starting USB device enumeration
+01:23:01.337756 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&1f22412b&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+01:23:01.340116 USBPROXY usbLibGetDevices: Found 3 USB devices, 0 captured
+01:23:07.510658 USBPROXY usbLibGetDevices: Starting USB device enumeration
+01:23:07.512339 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&1f22412b&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+01:23:07.514527 USBPROXY usbLibGetDevices: Found 3 USB devices, 0 captured
+01:23:17.624950 USBPROXY usbLibGetDevices: Starting USB device enumeration
+01:23:17.631369 USBPROXY usbLibGetDevices: Found 3 USB devices, 0 captured
+01:24:16.601499 USBPROXY usbLibGetDevices: Starting USB device enumeration
+01:24:16.603420 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&1f22412b&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+01:24:16.603611 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&1f22412b&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+01:24:16.603956 USBPROXY usbLibGetDevices: Found 3 USB devices, 0 captured
+01:24:16.607637 USBPROXY USB: Unknown USB device detected (idVendor: 0x0bda, idProduct: 0xb00c)
+01:24:16.607885 USBPROXY USB: Unknown USB device detected (idVendor: 0x30c9, idProduct: 0x0064)
+01:37:43.955999 dns-monitor HostDnsMonitor: updating information
+01:37:43.956433 dns-monitor HostDnsMonitor: unchanged
+01:41:20.628636 dns-monitor HostDnsMonitor: updating information
+01:41:20.628688 dns-monitor HostDnsMonitor: unchanged
+01:52:45.007208 dns-monitor HostDnsMonitor: updating information
+01:52:45.007317 dns-monitor HostDnsMonitor: unchanged
+01:52:50.950901 dns-monitor HostDnsMonitor: updating information
+01:52:50.950941 dns-monitor HostDnsMonitor: unchanged
+02:07:57.128676 dns-monitor HostDnsMonitor: updating information
+02:07:57.128722 dns-monitor HostDnsMonitor: unchanged
+02:07:59.156025 dns-monitor HostDnsMonitor: updating information
+02:07:59.156103 dns-monitor HostDnsMonitor: unchanged
+02:22:53.131209 dns-monitor HostDnsMonitor: updating information
+02:22:53.131314 dns-monitor HostDnsMonitor: unchanged
+02:22:55.289848 dns-monitor HostDnsMonitor: updating information
+02:22:55.289913 dns-monitor HostDnsMonitor: unchanged
+02:23:07.351596 dns-monitor HostDnsMonitor: updating information
+02:23:07.351642 dns-monitor HostDnsMonitor: unchanged
+02:23:10.354944 dns-monitor HostDnsMonitor: updating information
+02:23:10.354985 dns-monitor HostDnsMonitor: unchanged
+02:38:17.532210 dns-monitor HostDnsMonitor: updating information
+02:38:17.532280 dns-monitor HostDnsMonitor: unchanged
+02:41:20.621283 dns-monitor HostDnsMonitor: updating information
+02:41:20.621323 dns-monitor HostDnsMonitor: unchanged
+02:53:04.751752 dns-monitor HostDnsMonitor: updating information
+02:53:04.751910 dns-monitor HostDnsMonitor: unchanged
+02:53:26.844437 dns-monitor HostDnsMonitor: updating information
+02:53:26.844489 dns-monitor HostDnsMonitor: unchanged
+02:53:28.861583 dns-monitor HostDnsMonitor: updating information
+02:53:28.861618 dns-monitor HostDnsMonitor: unchanged
+03:09:12.153131 dns-monitor HostDnsMonitor: updating information
+03:09:12.154422 dns-monitor HostDnsMonitor: old information
+03:09:12.154474 dns-monitor   server 1: 192.168.77.181
+03:09:12.154489 dns-monitor   no domain set
+03:09:12.154500 dns-monitor   no search string entries
+03:09:12.154510 dns-monitor HostDnsMonitor: new information
+03:09:12.154520 dns-monitor   server 1: 192.168.174.2
+03:09:12.154531 dns-monitor   server 2: 192.168.77.181
+03:09:12.154548 dns-monitor   domain: localdomain
+03:09:12.154562 dns-monitor   no search string entries
+03:09:12.167833          HostDnsMonitorProxy::GetDomainName: localdomain
+03:09:12.168234          HostDnsMonitorProxy::GetNameServers:
+03:09:12.168313            name server 1: 192.168.174.2
+03:09:12.168328            name server 2: 192.168.77.181
+03:09:12.169865          HostDnsMonitorProxy::GetSearchStrings:
+03:09:12.169923            no search string entries
+03:23:07.253688 dns-monitor HostDnsMonitor: updating information
+03:23:07.254850 dns-monitor HostDnsMonitor: old information
+03:23:07.254894 dns-monitor   server 1: 192.168.174.2
+03:23:07.254904 dns-monitor   server 2: 192.168.77.181
+03:23:07.254912 dns-monitor   domain: localdomain
+03:23:07.254920 dns-monitor   no search string entries
+03:23:07.254927 dns-monitor HostDnsMonitor: new information
+03:23:07.254934 dns-monitor   server 1: 192.168.77.181
+03:23:07.254941 dns-monitor   no domain set
+03:23:07.254948 dns-monitor   no search string entries
+03:23:07.259430          HostDnsMonitorProxy::GetDomainName: no domain set
+03:23:07.259574          HostDnsMonitorProxy::GetNameServers:
+03:23:07.259586            name server 1: 192.168.77.181
+03:23:07.260147          HostDnsMonitorProxy::GetSearchStrings:
+03:23:07.260166            no search string entries
+03:23:13.721771 dns-monitor HostDnsMonitor: updating information
+03:23:13.721852 dns-monitor HostDnsMonitor: unchanged
+03:38:17.405754 dns-monitor HostDnsMonitor: updating information
+03:38:17.405818 dns-monitor HostDnsMonitor: unchanged
+03:38:19.421534 dns-monitor HostDnsMonitor: updating information
+03:38:19.421583 dns-monitor HostDnsMonitor: unchanged
+03:46:31.610880 dns-monitor HostDnsMonitor: updating information
+03:46:31.610928 dns-monitor HostDnsMonitor: unchanged
+03:52:34.792415 USBPROXY usbLibGetDevices: Starting USB device enumeration
+03:52:34.794173 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&1f22412b&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+03:52:34.800307 USBPROXY usbLibGetDevices: Found 3 USB devices, 0 captured
+03:52:41.597391 main     WM_QUERYENDSESSION: shutdown (0x00000000)
+03:52:41.602915 main     VBoxSvc has active connections: bActivity = false, lock count = 2
+03:52:43.547699 dns-monitor HostDnsMonitor: updating information
+03:52:43.547747 dns-monitor HostDnsMonitor: unchanged
+03:52:45.438639 main     WM_ENDSESSION: critical (TRUE/0x40000000)

@@ -1,0 +1,3 @@
+[filesystem "Eclipse Adoptium|22.0.2|989564617"]
+	timestampResolution = 1463 microseconds
+	minRacyThreshold = 0 nanoseconds

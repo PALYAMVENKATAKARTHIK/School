@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Mon Jan 06 22:45:32 IST 2025
+assertj-core-3.23.1-sources.jar>central=
+assertj-core-3.23.1.jar>central=
+assertj-core-3.23.1.pom>central=

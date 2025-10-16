@@ -1,0 +1,22 @@
+00:00:00.810746 VirtualBox GUI VM Selector Window 7.1.4 r165100 win.amd64 (Oct 10 2024 18:57:17) release log
+00:00:00.810748 Log opened 2025-04-22T14:29:05.922972800Z
+00:00:00.810749 Build Type: release
+00:00:00.810753 OS Product: Windows 11
+00:00:00.810753 OS Release: 10.0.26100
+00:00:00.810754 OS Service Pack: 
+00:00:00.833233 DMI Product Name: HP Laptop 15s-fq5xxx
+00:00:00.839690 DMI Product Version:  
+00:00:00.839700 Firmware type: UEFI
+00:00:00.840063 Secure Boot: Enabled
+00:00:00.840068 Host RAM: 7863MB (7.6GB) total, 1447MB available
+00:00:00.840074 Executable: C:\Program Files\Oracle\VirtualBox\VirtualBox.exe
+00:00:00.840074 Process ID: 26068
+00:00:00.840074 Package type: WINDOWS_64BITS_GENERIC
+00:00:00.840075 Windows Features:
+00:00:00.840076   Core Isolation (Memory Integrity): ENABLED
+00:00:00.840401 Qt version: 6.5.3
+00:00:00.841247 GUI: UIMediumEnumerator: Initial medium-enumeration finished!
+00:00:00.877914 GUI: UIMediumEnumerator: Medium-enumeration started...
+00:00:01.656428 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:02:27.520949 GUI: UICommon: Handling aboutToQuit request..
+00:02:28.899010 GUI: UICommon: aboutToQuit request handled!

@@ -1,0 +1,8 @@
+"*":
+  core:
+    telemetryConsent: "limited"
+  editor:
+    fontSize: 13
+    tabLength: 4
+  "exception-reporting":
+    userId: "31f06a47-b598-494e-a4ff-24f6a36b68dc"

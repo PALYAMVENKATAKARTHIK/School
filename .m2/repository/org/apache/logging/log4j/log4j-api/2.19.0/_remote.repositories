@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Mon Jan 06 22:44:19 IST 2025
+log4j-api-2.19.0-sources.jar>central=
+log4j-api-2.19.0.jar>central=
+log4j-api-2.19.0.pom>central=

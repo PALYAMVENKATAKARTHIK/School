@@ -1,0 +1,11 @@
+--2022-12-06 17:01:29--  https://download.eclipse.org/eclipse/downloads/drops4/R-4.25-202208311800/download.php?dropFile=ecjsrc-4.25.jar
+Resolving download.eclipse.org (download.eclipse.org)... 198.41.30.199
+Connecting to download.eclipse.org (download.eclipse.org)|198.41.30.199|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [text/html]
+Saving to: ‘download.php?dropFile=ecjsrc-4.25.jar’
+
+     0K                                                        10.9M=0s
+
+2022-12-06 17:01:29 (10.9 MB/s) - ‘download.php?dropFile=ecjsrc-4.25.jar’ saved [800]
+

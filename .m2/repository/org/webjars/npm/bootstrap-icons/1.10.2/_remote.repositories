@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Mon Jan 06 23:24:36 IST 2025
+bootstrap-icons-1.10.2-javadoc.jar>central=
+bootstrap-icons-1.10.2.jar>central=
+bootstrap-icons-1.10.2.pom>central=
