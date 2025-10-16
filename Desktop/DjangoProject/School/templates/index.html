@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+{% block title%}
+{% endblock title%}
+    </title>
+<link rel="stylesheet",href="styles.css"/>
+<style>
+    *{
+        box-sizing:border-box;
+        padding:0;
+        margin:0;
+    }
+    .nav_bar {
+        background-color:midnightblue;
+        height:40px;
+        width:100%;
+         align-items:center;
+         display:flex;
+    }
+    .nav-items{
+        display:flex;
+        flex-direction:row;
+       list-style:none;
+    }
+    a{
+        text-decoration:none;
+        color:white;
+        font-size:1.2rem;
+        margin-left:20px;
+    }
+    .fotter-bar{
+        display:flex;
+        width:100vw;
+        height:40px;
+        flex-direction:column;
+        background-color:midnightblue;
+        align-items:center;
+        justify-content:center;
+        position:fixed;
+        bottom:0px;
+        color:white;
+    }
+</style>
+</head>
+<body>
+<div class="nav_bar">
+<ul class="nav-items">
+    <li><a href="{% url 'home' %}">Home</a></li>
+    <li><a href="{% url 'Products' %}">Products</a></li>
+    <li><a href="{% url 'Services' %}">Services</a></li>
+    <li><a href="{% url 'Profiles' %}">Profiles</a></li>
+    <li><a href="{% url 'Transport' %}">Transport</a></li>
+    <li><a href="{% url 'Login' %}">Login</a></li>
+</div>
+<div>
+{% block content%}
+{% endblock content%}
+</div>
+<div class="fotter-bar">
+    <p style="text-align-center;">Copyrights @ 2024-25</p>
+
+</body>
+</html>
