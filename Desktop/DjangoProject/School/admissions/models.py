@@ -1,22 +1,21 @@
 from django.db import models
-
-
 class Admission(models.Model):
-    std_name=models.CharField(max_length=50)
-    stu_fname=models.CharField(max_length=50)
-    stu_age=models.IntegerField()
-    stu_dob=models.DateTimeField()
-    stu_fees=models.DecimalField(max_digits=5,decimal_places=2)
-    stu_active=models.BooleanField(default=True)
-    cr_date=models.DateTimeField(auto_now_add=True)
-    cr_time=models.TimeField(auto_now_add=True)
-    cr_date_time=models.DateTimeField(auto_now_add=True)
-    stu_email=models.EmailField()
-    stu_web_link=models.URLField()
-    fees=models.PositiveIntegerField()
+    Name = models.CharField(max_length=100)
+    father_Name = models.CharField(max_length=100)
+    Age = models.IntegerField()
+    dob = models.DateField()
+    fees = models.DecimalField(max_digits=10, decimal_places=2)
+    Status = models.BooleanField()
+    date = models.DateField()
+    time = models.TimeField()
+    date_time = models.DateTimeField()
+    Email = models.EmailField()
+    web_link = models.URLField()
+    fees = models.DecimalField(max_digits=10, decimal_places=2)
+
     def __str__(self):
-        return self.std_name
-    class meta():
-        verbose_name="admission"
-        verbose_name_plural="admissions"
-    
+        return self.Name
+
+    class Meta:
+        verbose_name = "admission"
+        verbose_name_plural = "admissions"

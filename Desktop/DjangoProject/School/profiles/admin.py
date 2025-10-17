@@ -6,3 +6,4 @@ class profilesAdmin(admin.ModelAdmin):
     
 admin.site.register(profiles,profilesAdmin)
 
+ 
